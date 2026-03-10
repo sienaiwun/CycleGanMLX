@@ -1,0 +1,15 @@
+# CycleGAN MLX — 依赖列表
+# 安装: venv311/bin/pip install -r requirements.txt
+
+# 核心框架（Apple Silicon GPU）
+mlx>=0.21.0
+
+# 图像处理
+Pillow>=10.0.0
+numpy>=1.26.0
+
+# 训练工具
+tqdm>=4.66.0
+
+# 可视化
+tensorboard>=2.14.0
